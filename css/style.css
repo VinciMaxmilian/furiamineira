@@ -316,3 +316,9 @@ input[type="file"] { padding: .6rem; }
 /* Manual de marca: logo sem efeitos, mín. 120px, área de respiro */
 .logo img{height:auto;width:140px;min-width:120px;padding:.4rem 0}
 .footer-inner>img{width:160px;min-width:120px;height:auto;margin-bottom:1rem}
+
+/* Vocal: foto real no lugar da silhueta de fundo */
+.sil-top.real { opacity: 1; width: 30%; left: 33%; top: -4%; }
+.sil-top.real img { opacity: 1; filter: grayscale(.35) contrast(1.15) brightness(.8) drop-shadow(0 0 18px rgba(0,0,0,.75));
+  -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent 92%); mask-image: linear-gradient(to bottom, #000 60%, transparent 92%); }
+.member-photo img[src$="vocal.webp"] { object-fit: cover; object-position: top; width: 100%; height: 100%; filter: grayscale(.3) contrast(1.1) brightness(.9); }
