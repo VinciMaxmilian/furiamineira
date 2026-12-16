@@ -335,3 +335,12 @@ input[type="file"] { padding: .6rem; }
 /* iPhone: cabeçalho cobre a área da Dynamic Island/status bar */
 .site-header { padding-top: env(safe-area-inset-top); }
 .member-body p + p { margin-top: .8em; }
+
+/* Membros: grade 2x2, cada card em quadrante (foto à esquerda, texto à direita) */
+.members-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+.members-grid .member { display: grid; grid-template-columns: 42% 1fr; align-items: stretch; }
+.members-grid .member-photo:has(img[src*="membro-"]) { aspect-ratio: auto; height: 100%; min-height: 300px; }
+.members-grid .member-body { padding: 1.25rem 1.4rem; }
+.members-grid .member-body p { font-size: .9rem; line-height: 1.55; }
+@media (max-width: 900px) { .members-grid { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .members-grid .member { grid-template-columns: 1fr; } .members-grid .member-photo:has(img[src*="membro-"]) { aspect-ratio: 4 / 5; height: auto; } }
