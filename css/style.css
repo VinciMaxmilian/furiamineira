@@ -334,3 +334,4 @@ input[type="file"] { padding: .6rem; }
 
 /* iPhone: cabeçalho cobre a área da Dynamic Island/status bar */
 .site-header { padding-top: env(safe-area-inset-top); }
+.member-body p + p { margin-top: .8em; }
