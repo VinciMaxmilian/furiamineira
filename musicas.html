@@ -13,7 +13,25 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=202612192328">
+  <script>
+    /* Abertura: aparece ao abrir o site numa aba nova; não ao recarregar nem ao navegar entre páginas */
+    (function () {
+      try {
+        var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+        var reload = nav ? nav.type === 'reload' : (performance.navigation && performance.navigation.type === 1);
+        var seen = sessionStorage.getItem('fmIntroVisto');
+        var calmo = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+        sessionStorage.setItem('fmIntroVisto', '1');
+        if (reload || seen || calmo) return;
+        document.documentElement.classList.add('fm-intro');
+        ['js/gsap.min.js', 'js/intro.js?v=202612192334'].forEach(function (src) {
+          var s = document.createElement('script'); s.src = src; s.async = false; document.head.appendChild(s);
+        });
+        setTimeout(function () { document.documentElement.classList.remove('fm-intro'); }, 9000);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css?v=202612192334">
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -66,6 +84,6 @@
       <p class="muted">© 2026 Fúria Mineira · Curitiba (PR)</p>
     </div>
   </footer>
-  <script src="js/main.js?v=202612192328"></script>
+  <script src="js/main.js?v=202612192334"></script>
 </body>
 </html>
