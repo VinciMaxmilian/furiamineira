@@ -90,7 +90,7 @@ img { max-width: 100%; height: auto; display: block; }
 /* ---------- Hero ---------- */
 .hero {
   background:
-    radial-gradient(ellipse at 70% 40%, rgba(165, 50, 26, .45), transparent 60%),
+    radial-gradient(ellipse at 70% 45%, #1d1e0d 0%, #1d1e0d 30%, transparent 80%),
     linear-gradient(180deg, var(--bg-deep), var(--bg));
   overflow: hidden;
 }
