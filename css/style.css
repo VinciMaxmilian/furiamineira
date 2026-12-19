@@ -383,3 +383,10 @@ input[type="file"] { padding: .6rem; }
   .page-title-text { padding-bottom: 0; }
   .page-title-img { max-width: 420px; margin-inline: auto; }
 }
+/* Sobre: faixa com a altura original; foto no tamanho cheio, cortada no que sobrar */
+.page-title-photo .container { align-items: stretch; }
+.page-title-media { position: relative; overflow: hidden; min-height: 100%; }
+.page-title-media .page-title-img { position: absolute; top: 0; left: 0; width: 100%; height: auto; }
+@media (max-width: 760px) {
+  .page-title-media { height: 300px; max-width: 420px; width: 100%; margin-inline: auto; }
+}
