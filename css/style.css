@@ -370,3 +370,16 @@ input[type="file"] { padding: .6rem; }
   .nav a, .nav a::before { transition: none; animation: none; }
 }
 .nav a:hover:hover { color: #fff; }
+
+/* Sobre: foto da banda ao lado do título, com o fundo escuro da foto */
+.page-title-photo { background: #0e1002; padding: 0; overflow: hidden; }
+.page-title-photo .container { display: grid; grid-template-columns: 1fr minmax(0, 480px); align-items: center; gap: 2rem; }
+.page-title-text { padding: 3rem 0 2.5rem; }
+.page-title-img { width: 100%; height: auto; display: block; align-self: end;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 14%, #000 86%, transparent 100%), linear-gradient(to bottom, #000 75%, transparent 100%);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent 0, #000 14%, #000 86%, transparent 100%), linear-gradient(to bottom, #000 75%, transparent 100%); mask-composite: intersect; }
+@media (max-width: 760px) {
+  .page-title-photo .container { grid-template-columns: 1fr; gap: 0; }
+  .page-title-text { padding-bottom: 0; }
+  .page-title-img { max-width: 420px; margin-inline: auto; }
+}
