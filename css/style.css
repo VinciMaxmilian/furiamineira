@@ -352,3 +352,4 @@ input[type="file"] { padding: .6rem; }
   -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 7%, #000 82%, transparent 100%), linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%);
   -webkit-mask-composite: source-in; mask-image: linear-gradient(to bottom, transparent 0, #000 7%, #000 82%, transparent 100%), linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%); mask-composite: intersect; }
 @media (max-width: 820px) { .hero-photo.hero-banda { max-width: 340px; } }
+.hero-photo.hero-banda::before { display: none; }
